@@ -1,0 +1,1 @@
+{ "name": "cr-lab", "version": "1.0.0", "private": true, "devDependencies": { "eslint": "^9.17.0" } }

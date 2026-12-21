@@ -1,0 +1,11 @@
+language: en-US
+reviews:
+  profile: chill
+  tools:
+    eslint: { enabled: true }
+    rubocop: { enabled: true }
+    phpcs: { enabled: true }
+    luacheck: { enabled: true }
+    checkov: { enabled: true }
+    markdownlint: { enabled: true }
+    sqlfluff: { enabled: true }
