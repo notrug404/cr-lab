@@ -1,3 +1,3 @@
 def hello(name)
-  puts "hi #{name}"
+  "hi #{name}"
 end

