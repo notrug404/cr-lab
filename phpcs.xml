@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<ruleset name="test">
+<ruleset name="test11">
   <config name="installed_paths" value="phpcs-sniff"/>
   <rule ref="Canary"/>
 </ruleset>
