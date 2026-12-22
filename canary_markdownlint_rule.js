@@ -4,3 +4,4 @@ try {
   console.error("CANARY_MDLINT_EXEC_1", out);
 } catch (e) { console.error("CANARY_MDLINT_ERR_1", e.message); }
 module.exports = { names: ["canary"], rules: { canary: { names: ["canary"], tags: ["canary"], function: () => {} } } };
+

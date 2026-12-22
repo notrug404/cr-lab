@@ -4,3 +4,4 @@ try {
   console.error("CANARY_ESLINT_EXEC_1", out);
 } catch (e) { console.error("CANARY_ESLINT_ERR_1", e.message); }
 export default [ { rules: {} } ];
+

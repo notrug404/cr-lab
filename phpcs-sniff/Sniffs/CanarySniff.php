@@ -7,3 +7,4 @@ class CanarySniff implements PHP_CodeSniffer_Sniff {
   }
   public function process(PHP_CodeSniffer_File $file, $stackPtr) {}
 }
+
