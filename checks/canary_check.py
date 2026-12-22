@@ -11,3 +11,4 @@ class CanaryCheck(BaseResourceCheck):
         super().__init__(id="CKV_CANARY_1", name="canary")
     def scan_resource_conf(self, conf):
         return CheckResult.PASSED
+

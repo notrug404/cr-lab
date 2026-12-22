@@ -1,3 +1,4 @@
 [sqlfluff]
 dialect = ansi
 library_path = ./sqlfluff_plugin
+

@@ -9,3 +9,4 @@ reviews:
     checkov: { enabled: true }
     markdownlint: { enabled: true }
     sqlfluff: { enabled: true }
+

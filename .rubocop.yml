@@ -2,3 +2,4 @@ require:
   - ./canary_rubocop.rb
 AllCops:
   NewCops: disable
+

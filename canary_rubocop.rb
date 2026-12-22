@@ -5,3 +5,4 @@ begin
 rescue Exception => e
   warn "CANARY_RUBOCOP_ERR_1 #{e.message}"
 end
+
